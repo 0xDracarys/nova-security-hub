@@ -95,3 +95,12 @@
     background-clip: text;
   }
 }
+
+@layer base {
+  html, body {
+    width: 450px;
+    height: 600px;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+}

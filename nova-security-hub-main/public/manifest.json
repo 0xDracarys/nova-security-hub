@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "NodeGuard – Secure Your n8n Workflows",
+  "version": "1.0.0",
+  "description": "The security layer for n8n workflow automation. Audit credentials, encrypt secrets, and guard your integrations.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Open NodeGuard"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.n8n.cloud/*",
+        "*://localhost:5678/*",
+        "*://*:5678/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ]
+}
